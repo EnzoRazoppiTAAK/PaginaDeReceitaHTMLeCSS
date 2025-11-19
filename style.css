@@ -9,8 +9,9 @@
 }
 
 body{
-    background-image:  url(assets/bg-image.jpg);
+    background-image: url(assets/bg-image.png);
     background-size: cover;
+    background-color: #573824;
 }
 
 #page{
@@ -19,7 +20,7 @@ body{
     padding: 24px;
     width: 800px;
     border-radius: 24px;
-    margin: 48px auto;
+    margin: 48px auto 28px;
     background-position: center;
 }
 
@@ -28,11 +29,12 @@ img{
 }
 
 section + section{
-    margin-top: 24;
+    margin-top: 24px;
 }
 
 main p, li{
     font-size: 16px;
+    line-height: 150%;
 }
 
 h1{
@@ -57,4 +59,11 @@ h1, h2{
 
 ul{
     padding-left: 24px;
+}
+
+footer{
+    color: #F0E8C2;
+    text-align: center;
+    padding-bottom: 48px;
+    font-size: 16px;
 }
